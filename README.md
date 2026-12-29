@@ -1,33 +1,30 @@
-# MNIST-Handwritten-Digit-Recognition
-A beginner-friendly Python project for handwritten digit recognition using the MNIST dataset<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/a675063e-2922-4407-a303-0c641969e792" />
 # MNIST Handwritten Digit Recognition
 
-## About
-This is my beginner-friendly AI/ML project using Python and the MNIST handwritten digit dataset.
-
-## Current Progress
-- [x] Google Colab setup
-- [x] MNIST dataset loading
-- [x] Training and testing data understanding
-- [ ] Image visualization
-- [ ] Data preprocessing
-- [ ] Neural Network
-- [ ] CNN model training
-- [ ] Model evaluation
-- [ ] Digit prediction interface
+## Project Overview
+A beginner-friendly deep learning project for recognizing handwritten digits from 0 to 9 using the MNIST dataset.
 
 ## Technologies
 - Python
-- TensorFlow / Keras
+- TensorFlow and Keras
 - NumPy
 - Matplotlib
 - Google Colab
 
 ## Dataset
-MNIST contains 70,000 grayscale handwritten digit images (0–9).
+- Training images: 60,000
+- Testing images: 10,000
+- Image size: 28 x 28 pixels
+
+## Project Objectives
+- Load and explore the MNIST dataset
+- Preprocess image data
+- Build a Convolutional Neural Network (CNN)
+- Train and evaluate the model
+- Predict handwritten digits
 
 ## Project Status
-In Progress 🚀
+Currently in development.
 
-## Developer
+## Author
 Manisha
+B.Tech CSE (AI & ML)
